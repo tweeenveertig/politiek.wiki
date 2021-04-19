@@ -45,9 +45,9 @@ Antwoorden: Ik heb er vertrouwen in / Ik heb er geen vertrouwen in
 
 Antwoorden: Voor de verkiezingen / Na de verkiezingen
 
-**Losse flodders**
+## Conclusie
 
-Referenda zijn in het verleden meestal niet in het voordeel van de zittende macht, zie [hier](https://www.meerdemocratie.nl/sites/default/files/gemeentelijke-referenda-lijst.pdf) en [hier](https://www.meerdemocratie.nl/sites/default/files/gemeentelijke-referenda-analyse.pdf)
+Nader te bepalen
 
 ## Bronnen
 [Boek](https://www.meerdemocratie.nl/sites/default/files/documents/verhulst-nijeboer-directe-democratie.pdf)
@@ -55,3 +55,5 @@ Referenda zijn in het verleden meestal niet in het voordeel van de zittende mach
 [Dossier](https://www.meerdemocratie.nl/dossier-referendum)
 
 [Over populisme](https://stukroodvlees.nl/de-populisme-referendum-paradox/)
+
+Referenda zijn in het verleden meestal niet in het voordeel van de zittende macht, zie [hier](https://www.meerdemocratie.nl/sites/default/files/gemeentelijke-referenda-lijst.pdf) en [hier](https://www.meerdemocratie.nl/sites/default/files/gemeentelijke-referenda-analyse.pdf)
