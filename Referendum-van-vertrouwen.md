@@ -48,3 +48,8 @@ Antwoorden: Voor de verkiezingen / Na de verkiezingen
 **Losse flodders**
 
 Referenda zijn in het verleden meestal niet in het voordeel van de zittende macht, zie [hier](https://www.meerdemocratie.nl/sites/default/files/gemeentelijke-referenda-lijst.pdf) en [hier](https://www.meerdemocratie.nl/sites/default/files/gemeentelijke-referenda-analyse.pdf)
+
+## Bronnen
+[Boek](https://www.meerdemocratie.nl/sites/default/files/documents/verhulst-nijeboer-directe-democratie.pdf)
+[Dossier](https://www.meerdemocratie.nl/dossier-referendum)
+[Over populisme](https://stukroodvlees.nl/de-populisme-referendum-paradox/)
