@@ -5,7 +5,7 @@ Kan een referendum van vertrouwen een waardevolle toevoeging zijn aan de Nederla
 
 Een politiek instrument om over een specifiek onderwerp het vertrouwen in de volksvertegenwoordiging te peilen. Hieronder staan de criteria.
 * Een gestandaardiseerde vraag naar vertrouwen in de volksvertegenwoordiging. Dat wil zeggen: bij elk referendum is de vraag hetzelfde.
-* Een gestandaardiseerde manier van antwoorden. Dat wil zeggen: bij elk referendum hebben kiezers dezelfde keuzes qua antwoorden.
+* Een gestandaardiseerde manier van antwoorden. Dat wil zeggen: bij elk referendum hebben kiezers dezelfde keuzes.
 * Het onderwerp van het referendum is de enige variabele. 
 
 **Wat is het doel?**
