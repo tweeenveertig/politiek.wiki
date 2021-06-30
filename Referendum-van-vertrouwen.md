@@ -25,15 +25,9 @@ Een uitslag waarbij de volksvertegenwoordiging onvoldoende vertrouwen krijgt van
 - Er is geen discussie meer mogelijk over politieke framing van vragen en antwoorden
 - Uitslagen van meerdere referenda worden onderling vergelijkbaar
 
-**Welke politieke belangen spelen er in een campagne over een referendum van vertrouwen?**
+## Praktisch
 
-Regeringspartijen hebben er belang bij om voorstellen en onderwerpen zorgvuldig te behandelen.
-
-Partijen die geen ambitie hebben om zelf te regeren, hebben vrij spel om obstructie te voeren.
-
-Partijen die ambities hebben om te regeren, hebben er belang bij om zorgvuldig af te wegen op welke vlakken het vertrouwen wordt aangevallen. 
-
-## In welke vormen kan een referendum van vertrouwen gegoten worden?
+### Voorbeeld vragen
 
 **Heeft u er vertrouwen in dat de regering/kamer/college/raad uw belangen in dit onderwerp voldoende behartigt?**
 
@@ -42,6 +36,32 @@ Antwoorden: Ik heb er vertrouwen in / Ik heb er geen vertrouwen in
 **Wilt u dat de huidige regering/kamer/college/raad over dit onderwerp beslist?**
 
 Antwoorden: Voor de verkiezingen / Na de verkiezingen
+
+
+### Hoe wordt bepaald over welk onderwerp een referendum van vertrouwen wordt gehouden?
+
+* Grondwetwijzigingen zijn verplicht onderwerp van een referendum van vertrouwen
+* Strafrechtelijke wetsvoorstellen zijn in principe onderwerp van een referendum van vertrouwen
+* Begrotingswetsvoorstellen en internationale verdragen zijn uitgesloten
+* Overige wetsvoorstellen kunnen op verzoek van 0,1% van de bevolking worden aangemeld
+
+Kamerleden kunnen geen wetsvoorstellen aanmelden voor een referendum van vertrouwen. Dat voorkomt dat het wordt ingezet als politiek instrument. 
+
+Er moet vooraf een advies door de Raad van State zijn gegeven en een debat in de Tweede Kamer zijn gehouden.
+
+### Hoe gaat stemmen?
+
+4 keer per jaar is een vast moment voor het stemmen over referenda. Stemmen gaat digitaal en per post. De vereiste opkomst is 25%. 
+
+### Wat zijn de risico's en maatregelen?
+
+Er kan reden zijn om een uitslag van een referendum niet te vertrouwen door bijvoorbeeld buitenlandse propaganda, hacking en stemfraude. De overheid kan vervolgens een bindend raadplegend referendum instellen. 
+
+Digitaal stemmen brengt risico's met zich mee voor het stemgeheim. Die zijn acceptabel omdat de impact van het controversieel verklaren van wetsvoorstellen relatief beperkt is. De belangrijkste maatregel is de bestaande fysieke verkiezingen. 
+
+Er vindt door dit referendum mogelijk een machtsverschuiving naar de media plaats. Het risico is bij dit referendum kleiner dan bij andere soorten referenda. 
+
+Volksvertegenwoordigers komen voortdurend in campagnestand, en hebben daardoor minder capaciteit voor de controlerende functie van het parlement. Dit risico kan worden ondervangen door versterking van de ondersteuning van Kamerleden, met geld dat specifiek wordt beschikbaar gesteld voor de controlefunctie. 
 
 ## Conclusie
 
@@ -52,6 +72,10 @@ Nader te bepalen
 
 [Dossier](https://www.meerdemocratie.nl/dossier-referendum)
 
+[Referenda in Zwitserland](https://nl.wikipedia.org/wiki/Politiek_in_Zwitserland)
+
 [Over populisme](https://stukroodvlees.nl/de-populisme-referendum-paradox/)
+
+[Soorten referenda](https://www.parlement.com/id/vkgejl6266ux/soorten_referenda)
 
 Referenda zijn in het verleden meestal niet in het voordeel van de zittende macht, zie [hier](https://www.meerdemocratie.nl/sites/default/files/gemeentelijke-referenda-lijst.pdf) en [hier](https://www.meerdemocratie.nl/sites/default/files/gemeentelijke-referenda-analyse.pdf)
